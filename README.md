@@ -7,7 +7,7 @@
 
 <div align="center">
 
-  <img src="./assets/nirmal-hero.png" width="100%" alt="Nirmal P - Software Developer" />
+  <img src="nirmal-hero.png" width="100%" alt="Nirmal P - Software Developer" />
 
   <br/>
 

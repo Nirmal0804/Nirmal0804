@@ -59,11 +59,10 @@ Website Development · Full-Stack Development · Digital Marketing
 <div align="center">
 
   <h2>TECHNOLOGIES I WORK WITH</h2>
-  <h3>TOOLS. TECHNOLOGIES. POSSIBILITIES.</h3>
+  
 
 </div>
 
-My development toolkit includes technologies for building modern applications, developing backend systems, and exploring intelligent solutions.
 
 **LANGUAGES**
 
@@ -109,9 +108,8 @@ My development toolkit includes technologies for building modern applications, d
 
   <h2>OPEN-SOURCE CONTRIBUTIONS</h2>
 
-  <h2>BUILD.</h2>
-  <h2>IMPROVE.</h2>
-  <h2>CONTRIBUTE.</h2>
+  <h2>BUILD. IMPROVE. CONTRIBUTE. </h2>
+  
 
   <br/>
 
@@ -137,9 +135,8 @@ My development toolkit includes technologies for building modern applications, d
 
   <h2>GITHUB ACTIVITY</h2>
 
-  <h2>CODE.</h2>
-  <h2>CONTRIBUTE.</h2>
-  <h2>REPEAT.</h2>
+  <h2>CODE. CONTRIBUTE. REPEAT.</h2>
+  
 
   <br/>
 
@@ -151,7 +148,7 @@ My development toolkit includes technologies for building modern applications, d
 
   <br/>
 
-  <sub>LIVE GITHUB STATISTICS · UPDATED DAILY</sub>
+  
 
 </div>
 

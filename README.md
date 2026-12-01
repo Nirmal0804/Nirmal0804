@@ -188,6 +188,7 @@ I believe in learning through collaboration and giving back to the developer com
 
 
 
+
 ## 05 / GITHUB ACTIVITY
 
 <div align="center">
@@ -199,18 +200,18 @@ I believe in learning through collaboration and giving back to the developer com
   <br/>
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Nirmal0804&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=D4AF37&text_color=111111&icon_color=D4AF37&include_all_commits=true"
-    alt="GitHub Statistics"
+    src="https://raw.githubusercontent.com/Nirmal0804/Nirmal0804/main/stats.svg"
+    alt="Live GitHub Contributions, Commits and Streak Statistics"
+    width="100%"
   />
 
-  <br/><br/>
+  <br/>
 
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Nirmal0804&hide_border=true&background=FFFFFF&ring=D4AF37&fire=D4AF37&currStreakLabel=111111&sideLabels=111111&currStreakNum=111111&sideNums=111111&dates=666666"
-    alt="GitHub Contribution Streak"
-  />
+  <sub>LIVE GITHUB STATISTICS · UPDATED DAILY</sub>
 
 </div>
+
+---
 
 ---
 

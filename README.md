@@ -7,7 +7,7 @@
 
 <div align="center">
 
-  <img src="nirmal-hero.png" width="100%" alt="Nirmal P - Software Developer" />
+  <img src="./nirmal-hero.png" width="100%" alt="Nirmal P - Software Developer" />
 
   <br/>
 
@@ -37,7 +37,12 @@
 
 ---
 
-## 01 / ABOUT ME
+<div align="center">
+
+  <h2>ABOUT ME</h2>
+  <h3>THINK. BUILD. IMPROVE.</h3>
+
+</div>
 
 I'm Nirmal, a Computer Science Engineering student passionate about software development, artificial intelligence, and emerging technologies.
 
@@ -51,28 +56,12 @@ Website Development · Full-Stack Development · Digital Marketing
 
 ---
 
-## 02 / WHAT I'M FOCUSED ON
+<div align="center">
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01 — FULL-STACK</h3>
-      Building responsive websites and scalable applications with modern frontend and backend technologies.
-    </td>
-    <td width="33%" valign="top">
-      <h3>02 — AI APPLICATIONS</h3>
-      Exploring and developing AI-powered applications that solve practical problems.
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 — AUTOMATION</h3>
-      Creating intelligent workflows and automation solutions to simplify everyday tasks.
-    </td>
-  </tr>
-</table>
+  <h2>TECHNOLOGIES I WORK WITH</h2>
+  <h3>TOOLS. TECHNOLOGIES. POSSIBILITIES.</h3>
 
----
-
-## 03 / TECHNOLOGIES I WORK WITH
+</div>
 
 My development toolkit includes technologies for building modern applications, developing backend systems, and exploring intelligent solutions.
 
@@ -116,82 +105,37 @@ My development toolkit includes technologies for building modern applications, d
 
 ---
 
-## 04 / OPEN-SOURCE CONTRIBUTIONS
-
-I believe in learning through collaboration and giving back to the developer community. I actively explore open-source projects, contribute improvements, and learn from developers around the world.
-
 <div align="center">
 
-  <h3>BUILD WITH. CONTRIBUTE TO. GROW TOGETHER.</h3>
+  <h2>OPEN-SOURCE CONTRIBUTIONS</h2>
 
-  <img src="https://img.shields.io/badge/13%2B-MERGED_PULL_REQUESTS-D4AF37?style=for-the-badge&labelColor=111111" />
-  <img src="https://img.shields.io/badge/5-FEATURED_PROJECTS-D4AF37?style=for-the-badge&labelColor=111111" />
+  <h2>BUILD.</h2>
+  <h2>IMPROVE.</h2>
+  <h2>CONTRIBUTE.</h2>
 
-</div>
+  <br/>
 
-### SELECTED CONTRIBUTIONS
+  <img
+    src="https://raw.githubusercontent.com/Nirmal0804/Nirmal0804/main/contributions.svg"
+    alt="Automatically updated open-source contribution statistics"
+    width="100%"
+  />
 
-<table>
-  <tr>
-    <td width="12%"><b>01</b></td>
-    <td>
-      <b><a href="https://github.com/Tanmay-Mirgal/scout">SCOUT</a></b><br/>
-      Preserved active and queued BullMQ jobs during enqueue operations.<br/>
-      <sub>BACKEND · JOB PROCESSING · <a href="https://github.com/Tanmay-Mirgal/scout/pull/13">VIEW PR #13</a></sub>
-    </td>
-    <td align="right"><img src="https://img.shields.io/badge/MERGED-D4AF37?style=flat&labelColor=111111" /></td>
-  </tr>
-  <tr>
-    <td><b>02</b></td>
-    <td>
-      <b><a href="https://github.com/KanishJebaMathewM/Truxify">TRUXIFY</a></b><br/>
-      Improved handling of malformed geocoding autocomplete results.<br/>
-      <sub>FLUTTER · ERROR HANDLING · <a href="https://github.com/KanishJebaMathewM/Truxify/pull/15225">VIEW PR #15225</a></sub>
-    </td>
-    <td align="right"><img src="https://img.shields.io/badge/MERGED-D4AF37?style=flat&labelColor=111111" /></td>
-  </tr>
-  <tr>
-    <td><b>03</b></td>
-    <td>
-      <b><a href="https://github.com/Nirmal0804/build-board">BUILD BOARD</a></b><br/>
-      Added and optimized the application favicon.<br/>
-      <sub>FRONTEND · <a href="https://github.com/Nirmal0804/build-board/pull/21">VIEW PR #21</a></sub>
-    </td>
-    <td align="right"><img src="https://img.shields.io/badge/MERGED-D4AF37?style=flat&labelColor=111111" /></td>
-  </tr>
-  <tr>
-    <td><b>04</b></td>
-    <td>
-      <b><a href="https://github.com/Nirmal0804/Datathon">DATATHON</a></b><br/>
-      Fixed missing pytest installation in the backend CI workflow.<br/>
-      <sub>CI / AUTOMATION · <a href="https://github.com/Nirmal0804/Datathon/pull/5">VIEW PR #5</a></sub>
-    </td>
-    <td align="right"><img src="https://img.shields.io/badge/MERGED-D4AF37?style=flat&labelColor=111111" /></td>
-  </tr>
-  <tr>
-    <td><b>05</b></td>
-    <td>
-      <b><a href="https://github.com/vicharanashala/tenali">TENALI</a></b><br/>
-      Fixed subtitle rendering in QuizLayout.<br/>
-      <sub>REACT · UI FIX · <a href="https://github.com/vicharanashala/tenali/pull/278">VIEW PR #278</a></sub>
-    </td>
-    <td align="right"><img src="https://img.shields.io/badge/MERGED-D4AF37?style=flat&labelColor=111111" /></td>
-  </tr>
-</table>
+  <br/>
 
-<div align="center">
-  <b><a href="https://github.com/Nirmal0804?tab=pulls">EXPLORE ALL PULL REQUESTS →</a></b>
+  <sub>MERGED PULL REQUESTS · EXTERNAL REPOSITORIES · FEATURED PROJECTS</sub>
+
+  <br/><br/>
+
+ 
+
 </div>
 
 ---
 
-
-
-
-
-## 05 / GITHUB ACTIVITY
-
 <div align="center">
+
+  <h2>GITHUB ACTIVITY</h2>
 
   <h2>CODE.</h2>
   <h2>CONTRIBUTE.</h2>
@@ -213,42 +157,31 @@ I believe in learning through collaboration and giving back to the developer com
 
 ---
 
----
+<div align="center">
 
+  <h2>LET'S CONNECT</h2>
+  <h3>HAVE AN IDEA? LET'S BUILD IT.</h3>
 
-
-## 06 / CURRENTLY EXPLORING
-
-Continuously expanding my knowledge and exploring new possibilities in technology.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-D4AF37?style=for-the-badge&logo=openai&logoColor=111111" />
-  <img src="https://img.shields.io/badge/DATA_SCIENCE-111111?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/MACHINE_LEARNING-D4AF37?style=for-the-badge&logo=tensorflow&logoColor=111111" />
-</p>
-
----
-
-## 07 / LET'S CONNECT
+</div>
 
 Have an interesting idea, a project to discuss, or an opportunity to collaborate? Feel free to reach out. I'm always open to connecting with fellow developers and exploring new possibilities.
 
 <div align="center">
 
   <a href="https://github.com/Nirmal0804">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="https://www.linkedin.com/in/nirmal-p-44645a326">
-    <img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=111111" />
+    <img src="https://img.shields.io/badge/LINKEDIN-D4AF37?style=for-the-badge&logo=linkedin&logoColor=111111" />
   </a>
 
   <a href="mailto:nirmal120207@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
   <a href="https://www.instagram.com/crafted_webs/">
-    <img src="https://img.shields.io/badge/Crafted_Webs-D4AF37?style=for-the-badge&logo=instagram&logoColor=111111" />
+    <img src="https://img.shields.io/badge/CRAFTED_WEBS-D4AF37?style=for-the-badge&logo=instagram&logoColor=111111" />
   </a>
 
 </div>
